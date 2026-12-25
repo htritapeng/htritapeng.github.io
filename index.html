@@ -1,12 +1,78 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Your Name</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Personal Site</title>
+  <script>
+    const saved = localStorage.getItem("theme");
+    const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+    if (saved === "dark" || (!saved && prefersDark)) {
+      document.documentElement.dataset.theme = "dark";
+    }
+  </script>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #18181b;
+      --card: #f4f4f5;
+      --border: #d4d4d8;
+    }
+
+    [data-theme="dark"] {
+      --bg: #111113;
+      --text: #f4f4f5;
+      --card: #1c1c20;
+      --border: #323238;
+    }
+
+    body {
+      margin: 0;
+      padding: 2rem;
+      font-family: system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    button {
+      padding: 0.5rem 0.9rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      cursor: pointer;
+    }
+  </style>
 </head>
 <body>
-  <h1> Rita Haun-Ting Peng</h1>
-  <p>Welcome to my personal website.</p>
+  <button id="theme-toggle" type="button" aria-label="Toggle dark mode">
+    Switch theme
+  </button>
+
+  <main>
+    <h1>Hi, welcome to my site</h1>
+    <p>Click the button above to switch between light and dark mode.</p>
+  </main>
+
+  <script>
+    const toggle = document.getElementById("theme-toggle");
+    const root = document.documentElement;
+
+    function updateLabel() {
+      const isDark = root.dataset.theme === "dark";
+      toggle.textContent = isDark ? "Light mode" : "Dark mode";
+    }
+
+    toggle.addEventListener("click", () => {
+      const isDark = root.dataset.theme === "dark";
+      const next = isDark ? "light" : "dark";
+      root.dataset.theme = next;
+      localStorage.setItem("theme", next);
+      updateLabel();
+    });
+
+    updateLabel();
+  </script>
 </body>
 </html>
