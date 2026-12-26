@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Research · Rita Huan-Ting Peng</title>
+  <meta name="description" content="NeuroAI, multimodal brain imaging, and precision medicine research by Rita Huan-Ting Peng." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,650&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css?v=center1" />
+  <script>
+    document.documentElement.dataset.theme = localStorage.getItem("rita-theme") === "light" ? "light" : "dark";
+  </script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="nav" id="site-nav" aria-label="Sections">
+        <a href="index.html">About</a>
+        <a href="research.html" aria-current="page">Research</a>
+        <a href="teaching.html">Teaching</a>
+        <a href="publications.html">Publications</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content" class="wrap">
+    <section class="page-hero">
+      <p class="kicker">Research</p>
+      <h1>NeuroAI, multimodal brain imaging, and precision medicine</h1>
+      <p class="lede">Deep learning for EEG, MRI, and clinical signals, aimed at personalized treatment for brain disorders.</p>
+      <div class="subnav">
+        <a class="pill" href="#overview">Overview</a>
+        <a class="pill" href="#recent">Recent work</a>
+        <a class="pill" href="#cad">AI for medical imaging</a>
+        <a class="pill" href="#trials">Computational neuroscience</a>
+      </div>
+    </section>
+
+    <section class="section" id="overview">
+      <h2>Research overview</h2>
+      <p>I am broadly interested in deep learning and machine learning applications in medicine and clinical settings, particularly for brain imaging and signal processing. By integrating EEG and multi-modal MRI (including T1, T2, FLAIR, DWI, and fMRI), the focus can be shifted toward neuro-level insights to design personalized treatments and targeted therapies for patients with brain disorders. This approach aims to improve rehabilitation outcomes for impairments resulting from conditions like stroke and Alzheimer’s disease.</p>
+      <p>With a background in medical science, I am intrigued by abnormal features and patterns in patient data. Using data science techniques, I specifically look into clinical interpretation through AI/ML models, comparing findings with disease hypotheses, such as the differences in somatosensory evoked potentials (SEP) in stroke patients.</p>
+      <p>In addition to my current research, I am also interested in developing tools for analyzing radiomics, genomics and computational phenotyping using natural language processing (NLP), large language models (LLMs), and time series analysis. This can help address missing data issues, which are common in clinical settings.</p>
+      <p>My goal is to develop innovative methods for analyzing clinical data across various modalities to address and solve actionable problems in clinical practice. I am open to collaborating on related topics. If you’re interested, please feel free to reach out at <a href="mailto:htpeng2@illinois.edu">htpeng2@illinois.edu</a>.</p>
+    </section>
+
+    <section class="section" id="recent">
+      <p class="kicker">UIUC · Beckman · JNERL</p>
+      <h2>Recent work</h2>
+      <p class="lede">Current projects in NeuroAI, multimodal stroke imaging, and precision neurorehabilitation.</p>
+      <div class="project-grid">
+        <article class="card project-card">
+          <p class="kicker">Beckman Fellow · 2025–2026</p>
+          <h3>Excitatory–inhibitory network localization</h3>
+          <p>Computational modeling of neural representations and spatio-temporal dynamics from large-scale EEG and multimodal brain data, including EEG foundation models, latent neural-state analysis, and temporal dynamics in neurological disorders.</p>
+        </article>
+        <article class="card project-card">
+          <p class="kicker">IEEE NER 2025</p>
+          <h3>Asynchronous EEG-to-fMRI translation</h3>
+          <p>Multi-dimensional feature mapping that translates EEG to fMRI in stroke, linking scalp signals to hemodynamic patterns for multimodal representation learning.</p>
+          <div class="pub-links">
+            <a class="btn" href="https://doi.org/10.1109/NER61569.2025.11588980">DOI</a>
+          </div>
+        </article>
+        <article class="card project-card">
+          <p class="kicker">NeuroImage · in preparation, 2026</p>
+          <h3>SPICE MRSI in chronic stroke</h3>
+          <p>Whole-brain SPICE MRSI showing concurrent dorsal premotor NAA and creatine alterations, used as a neurometabolic marker of post-stroke network change.</p>
+        </article>
+        <article class="card project-card">
+          <p class="kicker">NeuroImage: Clinical · submitted, 2026</p>
+          <h3>Corticofugal pathway tractography</h3>
+          <p>Sensorimotor corticofugal pathway degeneration and contralesional premotor compensation in chronic hemiparetic stroke, from DWI/DTI tractography.</p>
+        </article>
+        <article class="card project-card">
+          <p class="kicker">IEEE BHI 2025</p>
+          <h3>Fusion EEG model for neuromodulation</h3>
+          <p>Abnormal feature extraction from fused EEG representations, aimed at guiding neuromodulation after stroke.</p>
+          <div class="pub-links">
+            <a class="btn" href="https://openreview.net/forum?id=38JksYwgKY">OpenReview</a>
+          </div>
+        </article>
+        <article class="card project-card">
+          <p class="kicker">CSL Student Conference 2026</p>
+          <h3>AI-guided multimodal rehabilitation analysis</h3>
+          <p>Multimodal analysis of neural rehabilitation for precision healthcare, combining imaging and electrophysiology for individualized recovery models.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="cad">
+      <p class="kicker">AI for medical imaging</p>
+      <h2>Computer-aided diagnosis and segmentation</h2>
+      <p class="lede">Deep-learning methods for detection, segmentation, and robust analysis across X-ray and MRI, including work that merges heterogeneous public datasets.</p>
+      <div class="chip-row cad-skills">
+        <span class="chip">PyTorch</span>
+        <span class="chip">CNN–Transformers</span>
+        <span class="chip">Foundation models</span>
+        <span class="chip">Self-supervised learning</span>
+        <span class="chip">Segmentation</span>
+        <span class="chip">MRI harmonization</span>
+      </div>
+
+      <article class="feature-panel">
+        <div class="feature-copy">
+          <p class="kicker">Featured study · NYCU</p>
+          <h3>Early detection of chest nodules in X-ray images</h3>
+          <p>A YOLOv4 detector for lung nodules on chest X-rays. After preprocessing, the model reached 79% sensitivity with 3.04 false positives per image, supporting earlier review of suspicious findings.</p>
+          <div class="metric-grid">
+            <div class="metric"><strong>79%</strong><span>Sensitivity</span></div>
+            <div class="metric"><strong>3.04</strong><span>FP / image</span></div>
+            <div class="metric"><strong>YOLOv4</strong><span>Detection model</span></div>
+          </div>
+          <div class="pub-links">
+            <a class="btn" href="https://doi.org/10.3390/biomedicines10112839">Biomedicines 2022</a>
+            <a class="btn" href="publications.html#papers">Publication list</a>
+          </div>
+        </div>
+        <figure class="figure feature-figure">
+          <img src="assets/research/cad.png" alt="Chest X-ray panels with detected lung nodules marked in red" />
+          <figcaption>Chest X-ray examples with model detections. Panel A highlights a true-positive nodule.</figcaption>
+        </figure>
+      </article>
+
+      <div class="project-grid">
+        <article class="card project-card">
+          <p class="kicker">M.S. thesis · 2023</p>
+          <h3>3D brain-tumor contouring</h3>
+          <p>Boosting automatic contouring of brain tumors in 3D MR images by merging public datasets, so models see more varied scanners and protocols.</p>
+        </article>
+        <article class="card project-card">
+          <p class="kicker">NYCU · 2022–2023</p>
+          <h3>Lung segmentation and MRI harmonization</h3>
+          <p>Deep-learning pipelines for lung segmentation, MRI harmonization, and 3D brain-tumor segmentation, with attention to heterogeneous public imaging data.</p>
+        </article>
+        <article class="card project-card">
+          <p class="kicker">AAPM 2025</p>
+          <h3>Foundation models for lesion segmentation</h3>
+          <p>Integrating a foundation model with self-supervised learning for brain lesion segmentation on multimodal and diverse MRI datasets.</p>
+          <div class="pub-links">
+            <a class="btn" href="publications.html#talks">Talk</a>
+          </div>
+        </article>
+        <article class="card project-card">
+          <p class="kicker">Illinois AI and Health Summit 2024</p>
+          <h3>Domain shift in lesion segmentation</h3>
+          <p>A multi-image 3D UNet approach for brain lesion segmentation in neurorehabilitation, aimed at domain shift across MRI sources.</p>
+          <div class="pub-links">
+            <a class="btn" href="https://publish.illinois.edu/ritahtpeng/files/2024/04/AI_health_2024_UIUC.pdf">Poster</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="trials">
+      <p class="kicker">Stroke recovery and clinical trials</p>
+      <h2>Computational neuroscience</h2>
+      <p class="lede">Multimodal EEG, MRI, and stimulation studies of motor recovery after stroke, plus earlier quantitative modeling work.</p>
+      <div class="project-grid">
+        <article class="card project-card">
+          <p class="kicker">Trials · 2024</p>
+          <h3>Targeted HD-tDCS after stroke</h3>
+          <p>Randomized double-blind crossover study of anodal, cathodal, bilateral, and placebo stimulation. Primary outcome: motor evoked potential change. Secondary outcomes: FM-UE and Modified Ashworth Scale.</p>
+          <figure class="figure figure-sm">
+            <img src="assets/research/neuro.png" alt="Diagram of motor control pathways and anodal, cathodal, bilateral, and sham stimulation conditions" />
+            <figcaption>Motor pathways and stimulation conditions.</figcaption>
+          </figure>
+          <div class="pub-links">
+            <a class="btn" href="https://doi.org/10.1186/s13063-023-07886-w">DOI</a>
+          </div>
+        </article>
+        <article class="card project-card">
+          <p class="kicker">Progress in Biomedical Engineering · 2025</p>
+          <h3>Motor descending pathways in stroke</h3>
+          <p>Neuroengineering assessment of structural and functional change in motor descending pathways, combining imaging and electrophysiology.</p>
+          <div class="pub-links">
+            <a class="btn" href="https://doi.org/10.1088/2516-1091/adfeaa">DOI</a>
+          </div>
+        </article>
+        <article class="card project-card">
+          <p class="kicker">ICNR 2024</p>
+          <h3>Hemispheric shift of sensory feedback</h3>
+          <p>Somatosensory reorganization during post-stroke motor control, with implications for personalized rehabilitation.</p>
+          <div class="pub-links">
+            <a class="btn" href="https://doi.org/10.1007/978-3-031-77584-0_106">DOI</a>
+          </div>
+        </article>
+        <article class="card project-card">
+          <p class="kicker">Earlier work · 2017</p>
+          <h3>AGN dust mineralogy</h3>
+          <p>Mid-IR spectral modeling of newly formed dust in active galactic nuclei, showing oxides, amorphous silicates, and higher crystallinity than the Galactic ISM.</p>
+          <figure class="figure figure-sm">
+            <img src="assets/research/dust.jpg" alt="Mid-infrared spectrum and residual from the AGN dust mineralogy study" />
+            <figcaption>Spitzer-IRS spectral fit.</figcaption>
+          </figure>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>Rita Huan-Ting Peng · Urbana, Illinois</span>
+      <span class="footer-links">
+        <a href="gallery.html">Gallery</a>
+        <a href="news.html">News</a>
+        <button class="theme-toggle" id="theme-toggle" type="button">Light</button>
+        <span>htpeng2@illinois.edu</span>
+      </span>
+    </div>
+    <p class="bg-credit">Background: Carina Nebula Complex. Image credit: <a href="https://science.nasa.gov/asset/roman/carina-nebula-complex/">NASA, STScI, Caltech/IPAC</a>; image processing: Joseph DePasquale (STScI), Alyssa Pagan (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC).</p>
+  </footer>
+  <script src="js/site.js"></script>
+  <script>
+    if (!window.__ritaSiteReady) {
+      window.__ritaSiteReady = true;
+      (function () {
+        var root = document.documentElement;
+        var themeToggle = document.getElementById("theme-toggle");
+        var menuToggle = document.getElementById("menu-toggle");
+        var nav = document.getElementById("site-nav");
+        function applyTheme(theme) {
+          root.dataset.theme = theme;
+          localStorage.setItem("rita-theme", theme);
+          if (themeToggle) {
+            themeToggle.textContent = theme === "dark" ? "Light" : "Dark";
+            themeToggle.setAttribute("aria-label", theme === "dark" ? "Switch to light mode" : "Switch to dark mode");
+          }
+        }
+        var saved = localStorage.getItem("rita-theme");
+        applyTheme(saved === "light" ? "light" : "dark");
+        if (themeToggle) {
+          themeToggle.addEventListener("click", function () {
+            applyTheme(root.dataset.theme === "dark" ? "light" : "dark");
+          });
+        }
+        if (menuToggle && nav) {
+          menuToggle.addEventListener("click", function () {
+            var open = nav.classList.toggle("open");
+            menuToggle.setAttribute("aria-expanded", String(open));
+          });
+        }
+      })();
+    }
+  </script>
+</body>
+</html>

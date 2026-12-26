@@ -1,78 +1,183 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Rita Huan-Ting Peng</title>
+  <meta name="description" content="Rita Huan-Ting Peng is a PhD student in Bioengineering at UIUC working on computational neuroengineering, multimodal brain imaging, and stroke rehabilitation." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,650&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css?v=center1" />
   <script>
-    const saved = localStorage.getItem("theme");
-    const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-    if (saved === "dark" || (!saved && prefersDark)) {
-      document.documentElement.dataset.theme = "dark";
-    }
+    document.documentElement.dataset.theme = localStorage.getItem("rita-theme") === "light" ? "light" : "dark";
   </script>
-  <style>
-    :root {
-      --bg: #ffffff;
-      --text: #18181b;
-      --card: #f4f4f5;
-      --border: #d4d4d8;
-    }
-
-    [data-theme="dark"] {
-      --bg: #111113;
-      --text: #f4f4f5;
-      --card: #1c1c20;
-      --border: #323238;
-    }
-
-    body {
-      margin: 0;
-      padding: 2rem;
-      font-family: system-ui, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      transition: background 0.2s ease, color 0.2s ease;
-    }
-
-    button {
-      padding: 0.5rem 0.9rem;
-      border-radius: 999px;
-      border: 1px solid var(--border);
-      background: var(--card);
-      color: var(--text);
-      cursor: pointer;
-    }
-  </style>
 </head>
 <body>
-  <button id="theme-toggle" type="button" aria-label="Toggle dark mode">
-    Switch theme
-  </button>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="nav" id="site-nav" aria-label="Sections">
+        <a href="index.html" aria-current="page">About</a>
+        <a href="research.html">Research</a>
+        <a href="teaching.html">Teaching</a>
+        <a href="publications.html">Publications</a>
+      </nav>
+    </div>
+  </header>
 
-  <main>
-    <h1>Hi, welcome to my site</h1>
-    <p>Click the button above to switch between light and dark mode.</p>
+  <main id="content" class="wrap">
+    <section class="hero">
+      <figure class="portrait">
+        <img src="assets/rita.jpg" alt="Portrait of Rita Huan-Ting Peng" />
+      </figure>
+      <div>
+        <p class="kicker">PhD student · Bioengineering · UIUC</p>
+        <h1>Rita Huan-Ting Peng</h1>
+        <p class="lede">Computational neuroengineering, multimodal brain imaging, and personalized treatment for brain-related illness.</p>
+        <p>Rita Huan-Ting Peng is currently a PhD student in the Bioengineering department at UIUC. With Master’s degrees in Physics and Biophotonics, along with a Bachelor’s degree in Medical Imaging and Radiological Sciences, and years of working experience in clinical environments and the academic fields of astrophysics and mathematics at Academia Sinica in Taiwan, she is now conducting research at the <a href="https://publish.illinois.edu/jnerl-yang/">Illinois-Carle Joint Neural Engineering and Rehabilitation Laboratory (JNERL)</a>. Combining her scientific and clinical backgrounds, she aims to utilize multi-modal brain signals and imaging to segment lesions, discern underlying mechanisms, and accurately determine locations for personalized treatments in brain-related illnesses, such as stroke.</p>
+        <div class="link-row">
+          <a class="pill" href="mailto:htpeng2@illinois.edu">Email</a>
+          <a class="pill" href="https://scholar.google.com/citations?user=4CcgRa4AAAAJ&amp;hl=en">Google Scholar</a>
+          <a class="pill" href="https://github.com/htritapeng">GitHub</a>
+          <a class="pill" href="https://www.linkedin.com/in/ritapeng">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Research interests</h2>
+      <div class="chip-row">
+        <span class="chip">Biomedical Imaging</span>
+        <span class="chip">AI for Medical Imaging</span>
+        <span class="chip">Foundation Models</span>
+        <span class="chip">Representation Learning</span>
+        <span class="chip">Multimodal Learning</span>
+        <span class="chip">Computational Neuroscience</span>
+        <span class="chip">Precision Medicine</span>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Education</h2>
+      <ul class="plain-list">
+        <li><strong>Ph.D. Bioengineering</strong><br />University of Illinois Urbana-Champaign · GPA 4.0/4.0</li>
+        <li><strong>M.S. Biophotonics</strong><br />National Yang Ming Chiao Tung University<br />Thesis: Boosting the Performance of Automatic Contouring of Brain Tumors in 3D MR Images through Merging Public Datasets</li>
+        <li><strong>M.S. Physics</strong><br />National Taiwan Normal University</li>
+        <li><strong>B.S. Medical Imaging and Radiological Science</strong><br />Chang Gung University</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>Awards</h2>
+      <ul class="plain-list">
+        <li>Expanding Horizons Travel Grant Award, AAPM, Spring 2026</li>
+        <li>Beckman Institute Graduate Fellowship, 2025–26</li>
+        <li>Conference Presentation Award, University of Illinois Urbana-Champaign, Fall 2024</li>
+        <li>IEEE EMBC NextGen Scholar Award, 2024</li>
+        <li>Commendation, Academia Sinica, 2019</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>Membership</h2>
+      <div class="chip-row">
+        <span class="chip">AAPM, 2025–</span>
+        <span class="chip">IEEE EMBS, 2024–</span>
+        <span class="chip">Society for Neuroscience, 2024</span>
+        <span class="chip">Sigma Xi, 2025</span>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Academic service</h2>
+      <div class="grid-2">
+        <article class="card">
+          <h3>Editorial and committees</h3>
+          <ul class="plain-list">
+            <li>Editor, Frontiers in Rehabilitation Sciences</li>
+            <li>Main Track Program Committee, EAAI-27, held with AAAI 2027</li>
+            <li>Technical Program Committee, IEEE ISBI 2026</li>
+            <li>Session Chair, IEEE EMBC 2024: Medical Image Segmentation &amp; Classification; Biosignals &amp; Classifiers</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Reviewing</h3>
+          <ul class="plain-list">
+            <li>Journal of Neural Engineering; Medical &amp; Biological Engineering &amp; Computing; Biomedical Physics &amp; Engineering Express</li>
+            <li>Frontiers in Human Neuroscience; Frontiers in Neurology; Frontiers in Neuroscience; Frontiers in Virtual Reality</li>
+            <li>NeurIPS 2026 Workshops: Responsible Communication of Machine Learning Research in Biomedicine; Interpretability for Discovery; Women in Machine Learning</li>
+            <li>IEEE EMBC 2025–2026; BHI 2026; SPMB 2026; ISBI 2025; NER 2025</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Earlier roles</h2>
+      <ul class="plain-list">
+        <li>Publication Manager / Assistant Editor, Institute of Mathematics, Academia Sinica</li>
+        <li>Research Assistant, Institute of Astronomy &amp; Astrophysics, Academia Sinica</li>
+        <li>Research Assistant, Department of Physics, National Taiwan University</li>
+        <li>Clinical Research Assistant, Taipei Veterans General Hospital, Taiwan</li>
+        <li>Executive Secretary, Taiwan Precision Medicine Society, Taiwan</li>
+        <li>Radiographer, Linkou Chang Gung Memorial Hospital, Taiwan</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>Contact</h2>
+      <p>PhD Candidate / Graduate Research Assistant<br />
+      The Grainger College of Engineering, Department of Bioengineering<br />
+      Email: <a href="mailto:htpeng2@illinois.edu">htpeng2@illinois.edu</a></p>
+    </section>
   </main>
 
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>Rita Huan-Ting Peng · Urbana, Illinois</span>
+      <span class="footer-links">
+        <a href="gallery.html">Gallery</a>
+        <a href="news.html">News</a>
+        <button class="theme-toggle" id="theme-toggle" type="button">Light</button>
+        <span>htpeng2@illinois.edu</span>
+      </span>
+    </div>
+    <p class="bg-credit">Background: Carina Nebula Complex. Image credit: <a href="https://science.nasa.gov/asset/roman/carina-nebula-complex/">NASA, STScI, Caltech/IPAC</a>; image processing: Joseph DePasquale (STScI), Alyssa Pagan (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC).</p>
+  </footer>
+  <script src="js/site.js"></script>
   <script>
-    const toggle = document.getElementById("theme-toggle");
-    const root = document.documentElement;
-
-    function updateLabel() {
-      const isDark = root.dataset.theme === "dark";
-      toggle.textContent = isDark ? "Light mode" : "Dark mode";
+    if (!window.__ritaSiteReady) {
+      window.__ritaSiteReady = true;
+      (function () {
+        var root = document.documentElement;
+        var themeToggle = document.getElementById("theme-toggle");
+        var menuToggle = document.getElementById("menu-toggle");
+        var nav = document.getElementById("site-nav");
+        function applyTheme(theme) {
+          root.dataset.theme = theme;
+          localStorage.setItem("rita-theme", theme);
+          if (themeToggle) {
+            themeToggle.textContent = theme === "dark" ? "Light" : "Dark";
+            themeToggle.setAttribute("aria-label", theme === "dark" ? "Switch to light mode" : "Switch to dark mode");
+          }
+        }
+        var saved = localStorage.getItem("rita-theme");
+        applyTheme(saved === "light" ? "light" : "dark");
+        if (themeToggle) {
+          themeToggle.addEventListener("click", function () {
+            applyTheme(root.dataset.theme === "dark" ? "light" : "dark");
+          });
+        }
+        if (menuToggle && nav) {
+          menuToggle.addEventListener("click", function () {
+            var open = nav.classList.toggle("open");
+            menuToggle.setAttribute("aria-expanded", String(open));
+          });
+        }
+      })();
     }
-
-    toggle.addEventListener("click", () => {
-      const isDark = root.dataset.theme === "dark";
-      const next = isDark ? "light" : "dark";
-      root.dataset.theme = next;
-      localStorage.setItem("theme", next);
-      updateLabel();
-    });
-
-    updateLabel();
   </script>
 </body>
 </html>

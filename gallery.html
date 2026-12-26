@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery · Rita Huan-Ting Peng</title>
+  <meta name="description" content="Conference photos and presentations by Rita Huan-Ting Peng." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,650&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css?v=center1" />
+  <script>
+    document.documentElement.dataset.theme = localStorage.getItem("rita-theme") === "light" ? "light" : "dark";
+  </script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="nav" id="site-nav" aria-label="Sections">
+        <a href="index.html">About</a>
+        <a href="research.html">Research</a>
+        <a href="teaching.html">Teaching</a>
+        <a href="publications.html">Publications</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content" class="wrap">
+    <section class="page-hero">
+      <p class="kicker">Gallery</p>
+      <h1>Conferences and presentations</h1>
+      <p class="lede">Photos from the Illinois gallery, covering the 2024 AI and Health Summit, IEEE EMBC, and ICNR.</p>
+    </section>
+
+    <section class="section">
+      <div class="gallery-grid">
+        <figure class="gallery-card">
+          <img src="assets/gallery/summit-2024.png" alt="Rita Peng presenting a poster at the 7th Illinois AI and Health Summit" />
+          <figcaption>Healthy Aging of Brain and Mind with AI, 7th Illinois AI and Health Summit 2024. Chicago, April 15, 2024.</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <img src="assets/gallery/embc-2024-1.jpg" alt="Group photo from IEEE EMBC 2024 in Orlando" />
+          <figcaption>IEEE EMBC 2024, Orlando, FL, July 15–19, 2024.</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <img src="assets/gallery/embc-2024-2.jpg" alt="Session chairs standing in front of the EMBC 2024 program" />
+          <figcaption>IEEE EMBC 2024 session, Orlando, FL.</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <img src="assets/gallery/icnr-2024.jpg" alt="Rita Peng presenting at ICNR 2024" />
+          <figcaption>ICNR 2024. Talk on hemispheric shift of sensory feedback in post-stroke motor control.</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>Rita Huan-Ting Peng · Urbana, Illinois</span>
+      <span class="footer-links">
+        <a href="gallery.html" aria-current="page">Gallery</a>
+        <a href="news.html">News</a>
+        <button class="theme-toggle" id="theme-toggle" type="button">Light</button>
+        <span>htpeng2@illinois.edu</span>
+      </span>
+    </div>
+    <p class="bg-credit">Background: Carina Nebula Complex. Image credit: <a href="https://science.nasa.gov/asset/roman/carina-nebula-complex/">NASA, STScI, Caltech/IPAC</a>; image processing: Joseph DePasquale (STScI), Alyssa Pagan (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC).</p>
+  </footer>
+  <script src="js/site.js"></script>
+  <script>
+    if (!window.__ritaSiteReady) {
+      window.__ritaSiteReady = true;
+      (function () {
+        var root = document.documentElement;
+        var themeToggle = document.getElementById("theme-toggle");
+        var menuToggle = document.getElementById("menu-toggle");
+        var nav = document.getElementById("site-nav");
+        function applyTheme(theme) {
+          root.dataset.theme = theme;
+          localStorage.setItem("rita-theme", theme);
+          if (themeToggle) {
+            themeToggle.textContent = theme === "dark" ? "Light" : "Dark";
+            themeToggle.setAttribute("aria-label", theme === "dark" ? "Switch to light mode" : "Switch to dark mode");
+          }
+        }
+        var saved = localStorage.getItem("rita-theme");
+        applyTheme(saved === "light" ? "light" : "dark");
+        if (themeToggle) {
+          themeToggle.addEventListener("click", function () {
+            applyTheme(root.dataset.theme === "dark" ? "light" : "dark");
+          });
+        }
+        if (menuToggle && nav) {
+          menuToggle.addEventListener("click", function () {
+            var open = nav.classList.toggle("open");
+            menuToggle.setAttribute("aria-expanded", String(open));
+          });
+        }
+      })();
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>News · Rita Huan-Ting Peng</title>
+  <meta name="description" content="News and updates from Rita Huan-Ting Peng." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,650&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css?v=center1" />
+  <script>
+    document.documentElement.dataset.theme = localStorage.getItem("rita-theme") === "light" ? "light" : "dark";
+  </script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="nav" id="site-nav" aria-label="Sections">
+        <a href="index.html">About</a>
+        <a href="research.html">Research</a>
+        <a href="teaching.html">Teaching</a>
+        <a href="publications.html">Publications</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content" class="wrap">
+    <section class="page-hero">
+      <p class="kicker">News</p>
+      <h1>Awards, fellowships, and accepted work</h1>
+      <p class="lede">Updates from the Illinois news page, kept in reverse chronological order.</p>
+    </section>
+
+    <section class="section">
+      <ul class="news-list">
+        <li>
+          <span class="year">2026</span>
+          <span><a href="https://www.linkedin.com/posts/american-association-of-physicists-in-medicine_were-excited-to-announce-the-2026-round-activity-7407872775111221248-IU_W">Expanding Horizons Travel Grant Award, AAPM</a></span>
+        </li>
+        <li>
+          <span class="year">2025</span>
+          <span><a href="https://beckman.illinois.edu/article/2025/06/02/meet-the-2025-beckman-institute-graduate-fellows">Beckman GRA Fellow news</a></span>
+        </li>
+        <li>
+          <span class="year">04/24/2025</span>
+          <span>Our work on foundation model integration for brain lesion segmentation was accepted for oral presentation at 2025 AAPM. This project is conducted in collaboration with Dr. Hua Li’s team. Special thanks to Zong Fan for the valuable contributions.</span>
+        </li>
+        <li>
+          <span class="year">04/17/2025</span>
+          <span>Selected as 2025 Beckman Institute Graduate Fellow. Special thanks to Dr. Yuan Yang and Dr. Matthew Singh for their continued support. We also appreciate the collaboration and guidance from Prof. Brad Sutton, Prof. Zhi-Pei Liang, Prof. Yudu Li, Prof. Mark Anastasio, Prof. Hua Li, and Prof. Volodymyr Kindratenko.</span>
+        </li>
+        <li>
+          <span class="year">02/28/2025</span>
+          <span>Our abstract on motor pathway asymmetry was accepted for poster presentation at 2025 ASNR. This work explores the correlation between impairments and motor pathway asymmetry in chronic hemiparetic stroke, in collaboration with Dr. Brad Sutton and Dr. Paul B. Camacho.</span>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>Rita Huan-Ting Peng · Urbana, Illinois</span>
+      <span class="footer-links">
+        <a href="gallery.html">Gallery</a>
+        <a href="news.html" aria-current="page">News</a>
+        <button class="theme-toggle" id="theme-toggle" type="button">Light</button>
+        <span>htpeng2@illinois.edu</span>
+      </span>
+    </div>
+    <p class="bg-credit">Background: Carina Nebula Complex. Image credit: <a href="https://science.nasa.gov/asset/roman/carina-nebula-complex/">NASA, STScI, Caltech/IPAC</a>; image processing: Joseph DePasquale (STScI), Alyssa Pagan (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC).</p>
+  </footer>
+  <script src="js/site.js"></script>
+  <script>
+    if (!window.__ritaSiteReady) {
+      window.__ritaSiteReady = true;
+      (function () {
+        var root = document.documentElement;
+        var themeToggle = document.getElementById("theme-toggle");
+        var menuToggle = document.getElementById("menu-toggle");
+        var nav = document.getElementById("site-nav");
+        function applyTheme(theme) {
+          root.dataset.theme = theme;
+          localStorage.setItem("rita-theme", theme);
+          if (themeToggle) {
+            themeToggle.textContent = theme === "dark" ? "Light" : "Dark";
+            themeToggle.setAttribute("aria-label", theme === "dark" ? "Switch to light mode" : "Switch to dark mode");
+          }
+        }
+        var saved = localStorage.getItem("rita-theme");
+        applyTheme(saved === "light" ? "light" : "dark");
+        if (themeToggle) {
+          themeToggle.addEventListener("click", function () {
+            applyTheme(root.dataset.theme === "dark" ? "light" : "dark");
+          });
+        }
+        if (menuToggle && nav) {
+          menuToggle.addEventListener("click", function () {
+            var open = nav.classList.toggle("open");
+            menuToggle.setAttribute("aria-expanded", String(open));
+          });
+        }
+      })();
+    }
+  </script>
+</body>
+</html>
