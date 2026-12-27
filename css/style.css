@@ -250,6 +250,34 @@ h3 {
   border: 1px solid var(--line);
 }
 
+.icon-pill {
+  width: 2.45rem;
+  height: 2.45rem;
+  padding: 0;
+  justify-content: center;
+  color: var(--ink);
+}
+
+.icon-pill svg {
+  width: 1.15rem;
+  height: 1.15rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.icon-pill svg.filled {
+  fill: currentColor;
+  stroke: none;
+}
+
+.icon-pill:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
 .section {
   padding: 1.4rem 0 2.4rem;
   scroll-margin-top: 4.6rem;
